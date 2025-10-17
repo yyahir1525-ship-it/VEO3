@@ -1,0 +1,5 @@
+{
+  "name": "ProductDirector AI",
+  "description": "An expert multimodal orchestration engine that creates cinematic AI videos. It builds a full creative pipeline from a single product image: concept, posters, animated scenes, subtitles, thumbnails, and batch export — all structured, consistent, and API-ready.",
+  "requestFramePermissions": []
+}
